@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360" fill="none" role="img" aria-label="Illustrative budgeting overview showing Essentials, Goals, and Everyday spending bars with a wallet and calendar">
+  <!-- Sparkle accents (Warm Amber) -->
+  <g stroke="#FABA55" stroke-width="6" stroke-linecap="round">
+    <path d="M98 76 L88 54"/>
+    <path d="M116 66 L122 44"/>
+    <path d="M78 96 L58 88"/>
+  </g>
+  <!-- Botanical leaf accents behind board -->
+  <path d="M120 238 C86 226 68 186 78 156 C108 168 134 198 136 234 Z" fill="#03744C" opacity="0.72"/>
+  <path d="M138 232 C120 198 128 160 154 142 C168 168 168 206 152 232 Z" fill="#99CC33" opacity="0.88"/>
+  <!-- Calendar peeking on right -->
+  <g transform="rotate(8 424 196)">
+    <rect x="378" y="122" width="96" height="148" rx="18" fill="#A4E0B7"/>
+    <rect x="372" y="114" width="96" height="148" rx="18" fill="#F6FAF3" stroke="#85C79B" stroke-width="2"/>
+    <path d="M398 104 V124 M440 104 V124" stroke="#03744C" stroke-width="8" stroke-linecap="round"/>
+    <path d="M396 168 L404 176 L418 158" stroke="#03744C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="428" y="164" width="26" height="8" rx="4" fill="#CBEAD4"/>
+    <path d="M396 206 L404 214 L418 196" stroke="#03744C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="428" y="202" width="26" height="8" rx="4" fill="#CBEAD4"/>
+  </g>
+  <!-- Floating tilted budget board (illustrative fallback, not an app screenshot) -->
+  <g transform="rotate(-4.5 256 176)">
+    <rect x="122" y="72" width="286" height="222" rx="28" fill="#062419" fill-opacity="0.18"/>
+    <rect x="114" y="60" width="286" height="222" rx="28" fill="#DCF2E3"/>
+    <rect x="124" y="70" width="266" height="202" rx="20" fill="#FFFFFF"/>
+    <!-- Row 1: Essentials -->
+    <circle cx="160" cy="112" r="21" fill="#E6F5EB"/>
+    <path d="M150 106 h4 l3 11 h12 l2.5 -8 h-13.5" stroke="#03744C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="158" cy="121" r="1.8" fill="#03744C"/>
+    <circle cx="167" cy="121" r="1.8" fill="#03744C"/>
+    <text x="192" y="106" fill="#062419" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="750">Essentials</text>
+    <rect x="192" y="114" width="174" height="14" rx="7" fill="#E6F5EB"/>
+    <rect x="192" y="114" width="124" height="14" rx="7" fill="#03744C"/>
+    <!-- Row 2: Goals -->
+    <circle cx="160" cy="172" r="21" fill="#FFF4DE"/>
+    <circle cx="160" cy="172" r="9.5" stroke="#D98B1E" stroke-width="2.4"/>
+    <circle cx="160" cy="172" r="4.5" stroke="#D98B1E" stroke-width="2.2"/>
+    <circle cx="160" cy="172" r="1.8" fill="#D98B1E"/>
+    <text x="192" y="166" fill="#062419" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="750">Goals</text>
+    <rect x="192" y="174" width="174" height="14" rx="7" fill="#E6F5EB"/>
+    <rect x="192" y="174" width="94" height="14" rx="7" fill="#FABA55"/>
+    <!-- Row 3: Everyday spending -->
+    <circle cx="160" cy="232" r="21" fill="#EFF7DC"/>
+    <path d="M151 226 h14 v7 a5 5 0 0 1 -5 5 h-4 a5 5 0 0 1 -5 -5 z M165 228 h3 a3 3 0 0 1 0 6 h-3" stroke="#537A14" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="192" y="226" fill="#062419" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="750">Everyday spending</text>
+    <rect x="192" y="234" width="174" height="14" rx="7" fill="#E6F5EB"/>
+    <rect x="192" y="234" width="142" height="14" rx="7" fill="#99CC33"/>
+  </g>
+  <!-- Wallet tucked bottom-left -->
+  <g transform="rotate(-11 118 292)">
+    <rect x="76" y="224" width="76" height="46" rx="10" transform="rotate(-10 114 247)" fill="#FABA55"/>
+    <rect x="88" y="228" width="76" height="46" rx="10" fill="#99CC33"/>
+    <rect x="64" y="246" width="108" height="72" rx="16" fill="#062419"/>
+    <rect x="64" y="254" width="108" height="64" rx="16" fill="#03744C"/>
+    <rect x="136" y="276" width="42" height="28" rx="14" fill="#062419"/>
+    <circle cx="151" cy="290" r="6.5" fill="#FABA55"/>
+  </g>
+</svg>

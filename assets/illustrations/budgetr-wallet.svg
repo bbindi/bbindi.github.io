@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" fill="none" role="img" aria-label="Illustrative Budget.R wallet with cards">
+  <!-- Sparkle accents (Martian Lime & Warm Amber) -->
+  <g stroke="#99CC33" stroke-width="5.5" stroke-linecap="round">
+    <path d="M168 42 L176 18"/>
+    <path d="M192 50 L212 32"/>
+    <path d="M204 72 L228 66"/>
+  </g>
+  <!-- Tilted wallet group -->
+  <g transform="rotate(-7 132 146)">
+    <!-- Cards peeking out (Warm Amber & Martian Lime) -->
+    <rect x="74" y="54" width="118" height="72" rx="14" transform="rotate(-12 133 90)" fill="#FABA55"/>
+    <rect x="92" y="62" width="118" height="72" rx="14" transform="rotate(-2 151 98)" fill="#99CC33"/>
+    <!-- Wallet shadow -->
+    <rect x="52" y="102" width="168" height="122" rx="26" fill="#062419" fill-opacity="0.28"/>
+    <!-- Wallet back flap -->
+    <rect x="46" y="88" width="168" height="120" rx="24" fill="#062419"/>
+    <!-- Wallet front body -->
+    <rect x="46" y="102" width="168" height="110" rx="24" fill="#03744C"/>
+    <!-- Subtle inner seam -->
+    <rect x="56" y="112" width="148" height="90" rx="18" stroke="#A4E0B7" stroke-width="2" stroke-dasharray="6 5" fill="none" opacity="0.65"/>
+    <!-- Clasp strap -->
+    <rect x="164" y="136" width="60" height="44" rx="22" fill="#062419"/>
+    <!-- Warm Amber snap button -->
+    <circle cx="186" cy="158" r="10" fill="#FABA55"/>
+    <circle cx="186" cy="158" r="4.5" fill="#D98B1E"/>
+  </g>
+</svg>

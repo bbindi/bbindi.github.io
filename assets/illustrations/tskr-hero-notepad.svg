@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 340" fill="none" role="img" aria-label="Illustrative Tsk.R checklist notepad showing Make a plan, Actually start, and Finish what you started">
+  <!-- Sparkle accents -->
+  <g stroke="#FFA12E" stroke-width="6.5" stroke-linecap="round">
+    <path d="M312 48 L322 24"/>
+    <path d="M336 62 L358 46"/>
+    <path d="M346 86 L372 82"/>
+  </g>
+  <!-- Tilted notepad -->
+  <g transform="rotate(6.5 210 175)">
+    <!-- Soft shadow -->
+    <rect x="68" y="64" width="286" height="248" rx="28" fill="#060919" fill-opacity="0.45"/>
+    <!-- Bottom paper depth -->
+    <rect x="58" y="56" width="286" height="244" rx="28" fill="#E6DDD3"/>
+    <!-- Top sheet -->
+    <rect x="58" y="48" width="286" height="238" rx="28" fill="#FFFDF9"/>
+    <!-- Binding rings -->
+    <g stroke="#F07B16" stroke-width="11" stroke-linecap="round" fill="none">
+      <path d="M104 38 C104 10 126 10 126 38 L126 62"/>
+      <path d="M164 38 C164 10 186 10 186 38 L186 62"/>
+      <path d="M224 38 C224 10 246 10 246 38 L246 62"/>
+      <path d="M284 38 C284 10 306 10 306 38 L306 62"/>
+    </g>
+    <!-- Holes -->
+    <circle cx="126" cy="64" r="6" fill="#C7BDB2"/>
+    <circle cx="186" cy="64" r="6" fill="#C7BDB2"/>
+    <circle cx="246" cy="64" r="6" fill="#C7BDB2"/>
+    <circle cx="306" cy="64" r="6" fill="#C7BDB2"/>
+    <!-- Row 1 -->
+    <rect x="86" y="92" width="38" height="38" rx="10" fill="#FF8F24"/>
+    <path d="M95 111 L103 119 L115 103" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="138" y="119" fill="#181F38" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="750" letter-spacing="-0.02em">Make a plan</text>
+    <!-- Row 2 -->
+    <rect x="86" y="146" width="38" height="38" rx="10" fill="#FF8F24"/>
+    <path d="M95 165 L103 173 L115 157" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="138" y="173" fill="#181F38" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="750" letter-spacing="-0.02em">Actually start</text>
+    <!-- Row 3 -->
+    <rect x="86" y="200" width="38" height="38" rx="10" fill="#FF8F24"/>
+    <path d="M95 219 L103 227 L115 211" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="138" y="221" fill="#181F38" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="21" font-weight="750" letter-spacing="-0.02em">Finish what you</text>
+    <text x="138" y="247" fill="#181F38" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="21" font-weight="750" letter-spacing="-0.02em">started</text>
+  </g>
+  <!-- Tilted pencil -->
+  <g transform="rotate(34 345 245)">
+    <rect x="328" y="170" width="32" height="122" rx="7" fill="#FFA12E"/>
+    <rect x="344" y="170" width="16" height="122" rx="5" fill="#E67110"/>
+    <polygon points="328,288 360,288 344,322" fill="#F5D3AD"/>
+    <polygon points="338,308 350,308 344,322" fill="#181F38"/>
+    <rect x="328" y="156" width="32" height="18" rx="4" fill="#DFE5EE"/>
+    <rect x="328" y="144" width="32" height="16" rx="6" fill="#FF6B42"/>
+  </g>
+</svg>
